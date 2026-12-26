@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graduation fit · Jobs</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<aside><div class="brand">H</div><nav></nav></aside>
+<main>
+<header><b>Jobs</b><button class="tab active">Search</button><button class="tab">Saved</button><small>Prototype with made-up data</small><span class="avatar">AJ</span></header>
+<section class="tools">
+<label class="search"><span data-icon="search"></span><input type="search" placeholder="Describe a job you want" aria-label="Search title, employer or location"></label>
+<label class="date"><span data-icon="cap"></span>Graduating <select id="grad" aria-label="Graduation month"></select></label>
+<select id="filter" aria-label="Graduation fit"><option value="all">All graduation fits</option><option value="yes">Matches only</option><option value="maybe">Date not listed</option><option value="no">Outside window</option></select>
+<button id="clear">Clear all</button></section>
+<section class="shortcuts">Shortcuts<button>🌱 Under 10 applicants</button><button>☀️ Summer 2027</button><button>💻 Remote</button><button>💵 $35/hr and up</button></section>
+<div class="columns"><section id="results"><div class="sort"><span id="count" aria-live="polite"></span>Sort by <select id="sort" aria-label="Sort by"><option>Most relevant</option><option>Graduation fit</option><option>Highest pay</option></select></div>
+<div id="cards"></div></section>
+<article id="detail"></article></div>
+</main><script src="app.js"></script></body></html>
